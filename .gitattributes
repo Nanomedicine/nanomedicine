@@ -1,0 +1,10 @@
+# Preserve exact upstream bytes so catalog SHA-256 checks survive checkout.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.pptx binary
+*.docx binary
